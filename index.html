@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Drexler Aviation | Private Jet Charter</title>
+<meta name="claude:search" content="Marketing site for a private jet charter broker called Drexler Aviation. Visitors search discounted empty leg flights, request a charter quote and read how brokering works. Dark navy luxury aviation look; the owner uploads jet photos and adds flights.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/app.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#home" aria-label="Drexler Aviation home"><img id="hlogo" alt="Drexler Private Aviation" width="100" height="46"><span class="lgt">PRIVATE AVIATION</span></a>
+<button class="burger" id="bg" aria-label="Menu" aria-expanded="false">Menu</button>
+<nav id="nav" aria-label="Main">
+<div class="nl">
+<div class="dg"><button class="dd" type="button">Services</button><div class="dm"><a href="#services" data-c="turbo">Turboprops</a><a href="#services" data-c="light">Light Jets</a><a href="#services" data-c="mid">Midsize &amp; Super Midsize</a><a href="#services" data-c="heavy">Heavy &amp; Ultra Long Range</a><a href="#services" data-c="group">Group &amp; Corporate</a></div></div>
+<a href="#empty-legs">Empty Legs</a>
+<a href="#about">About</a>
+<div class="dg"><button class="dd" type="button">Company</button><div class="dm"><a href="#how">How It Works</a><a href="#safety">Safety</a><a href="#concierge">Concierge</a><a href="#faq">FAQ</a></div></div>
+</div>
+<div class="nr"><a class="tel" href="tel:+18005550190">+1 (800) 555-0190</a><button id="acct">Sign In</button></div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="home">
+<div class="split">
+<div>
+<div class="kick">Private Jet Charter Brokerage</div>
+<h1>Fly private.<br>On your terms.</h1>
+<p class="sub">Private charter arranged with certificated operators and handled by dedicated specialists, from your first request to landing.</p>
+<p class="hn">Drexler Private Aviation is an air charter broker, not a direct air carrier.</p>
+</div>
+<img class="jet" src="images/photo-1.jpg" alt="Private jet with its airstair open on a sunny airport ramp">
+</div>
+<form class="qbar" id="hq" autocomplete="off">
+<label>From (city or ICAO)<input id="hf" required></label>
+<label>To (city or ICAO)<input id="ht" required></label>
+<label>Departure date<input id="hd" type="date"></label>
+<label>Return date<input id="hr" type="date"></label>
+<label>Passengers<input id="hp" type="number" min="1" max="19"></label>
+<button class="btn" type="submit">Request Quote</button>
+</form>
+</section>
+
+<section id="services"><div class="wrap">
+<div class="eyebrow">Services</div><h2>Find your aircraft</h2>
+<p class="mu">Enter your route to see an estimated flight time and price for each type of aircraft. One nautical mile (nm) is about 1.15 regular miles.</p>
+<div class="search" role="search">
+<div><label for="sf">From</label><input id="sf" autocomplete="off"></div>
+<div><label for="st">To</label><input id="st" autocomplete="off"></div>
+<div><label for="sd">Date</label><input id="sd" type="date"></div>
+<div><label for="sp">Passengers</label><select id="sp"><option value="0">Any</option><option>1</option><option>2</option><option>4</option><option>6</option><option>8</option><option>10</option><option>15</option></select></div>
+<button class="btn" id="sg">Search</button>
+</div>
+<div id="res" aria-live="polite"></div>
+<h3 style="margin-top:44px">Browse by category</h3><p class="mu" style="margin-top:0">Select a category to see its range, speed, altitude, seats and baggage.</p>
+<div class="cards" id="cats"></div>
+<div id="fp" hidden><h3 id="fh"></h3><div id="fo"></div><div class="specs" id="fs"></div><div id="fu"></div>
+<h3 style="margin-top:32px">Example aircraft</h3><div class="grid" id="fg"></div>
+<p class="demo">Figures are typical, approximate ranges for the category and vary by aircraft, operator, weather and passenger load. Baggage depends on weight and fuel. We confirm exact details when you request a quote. Photos and illustrations are for reference.</p></div>
+</div></section>
+
+<section id="how" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap">
+<div class="eyebrow">How It Works</div><h2>Three steps to wheels up</h2>
+<div class="cards">
+<div class="card"><div class="n">01</div><h3>Tell us your trip</h3><p>Share your route, dates and group size. Quotes come back fast.</p></div>
+<div class="card"><div class="n">02</div><h3>Choose your aircraft</h3><p>We compare operators and present the best options with clear pricing.</p></div>
+<div class="card"><div class="n">03</div><h3>Fly</h3><p>Arrive shortly before departure. We handle the details end to end.</p></div>
+</div></div></section>
+
+<section id="about"><div class="wrap about"><div><div class="eyebrow">About Us</div><h2>Built on more than a decade in logistics</h2><p>Drexler Aviation was founded by someone who has spent over ten years in the logistics industry, moving people and freight where they need to be, on time, through changing conditions and tight deadlines.</p><p>Private aviation is logistics at its most demanding. Schedules shift, details matter, and there is no room for guesswork. We bring that same discipline to every trip: careful planning, clear communication and a direct line to a real person from your first request to landing.</p><p>As a charter broker, we do not own aircraft. Our job is to find the right aircraft and operator for your trip, and to look after the details so you can focus on your journey.</p></div><div><div class="badge"><b>10+</b><span>Years in logistics</span></div><div class="pts"><div><h3>Plan first</h3><p>Routes, timing, airports and ground transport are considered before you fly.</p></div><div><h3>Straight answers</h3><p>Clear quotes that show what is included, and honest advice on charter versus empty leg.</p></div><div><h3>One point of contact</h3><p>You deal with us from request to landing.</p></div></div></div></div></section>
+<section id="safety" style="background:var(--bg2);border-block:1px solid var(--line)"><div class="wrap"><div class="eyebrow">Safety First</div><h2>How we choose who flies you</h2><p class="mu" style="max-width:680px">We do not operate aircraft, so choosing the right operator is the most important part of our job. Before we put you on a flight, we look at:</p><div class="cards" style="margin-top:24px"><div class="card"><div class="n">01</div><h3>Certificated operators</h3><p>Your flight is operated by an FAA-certificated air carrier, which holds operational control and is responsible for the flight.</p></div><div class="card"><div class="n">02</div><h3>Third-party safety audits</h3><p>Where available, we review audit status from independent programs such as ARGUS, Wyvern and IS-BAO.</p></div><div class="card"><div class="n">03</div><h3>Insurance</h3><p>We ask operators for current proof of insurance coverage before arranging a flight.</p></div><div class="card"><div class="n">04</div><h3>Clear information</h3><p>You know the aircraft type and operator before you commit, and we answer questions plainly.</p></div></div></div></section>
+<section id="concierge"><div class="wrap"><div class="eyebrow">Concierge</div><h2>Tailored to your trip</h2><p class="mu" style="max-width:680px">A flight is more than the aircraft. Tell us what you need and we will arrange it with the operator and local providers, subject to availability.</p><div class="cards" style="margin-top:24px"><div class="card"><h3>Catering</h3><p>Meals and drinks arranged to your taste and any dietary needs.</p></div><div class="card"><h3>Ground transportation</h3><p>Cars or drivers waiting at both ends of your trip.</p></div><div class="card"><h3>Pets and special requests</h3><p>Pet travel and other requests, confirmed with the operator in advance.</p></div><div class="card"><h3>International trips</h3><p>Help with the planning that crossing borders involves, such as customs and permits.</p></div><div class="card"><h3>Groups and last-minute trips</h3><p>Larger parties and short-notice travel, handled by a person who answers.</p></div></div></div></section>
+<section id="empty-legs"><div class="wrap">
+<div class="eyebrow">Exclusive Empty Leg Opportunities</div>
+<p class="tag">Private Aviation Within Reach</p>
+<h2>Explore our discounted empty leg flights</h2>
+<p class="mu">When a jet returns or repositions without passengers, you can fly it for a fraction of the regular charter price.</p>
+<div class="search" role="search">
+<div><label for="f">From</label><input id="f"></div>
+<div><label for="t">To</label><input id="t"></div>
+<div><label for="d">Date</label><input id="d" type="date"></div>
+<div><label for="p">Passengers</label><select id="p"><option value="0">Any</option><option>1</option><option>2</option><option>4</option><option>6</option><option>8</option><option>10</option></select></div>
+<button class="btn" id="go">Search</button>
+</div>
+<div class="grid" id="legs"></div>
+<p class="demo" id="demo"></p>
+<div class="admin" id="admin" hidden>
+<h3>Owner panel: add an empty leg</h3>
+<p class="mu" style="margin:0;font-size:.9rem">Only you see this. Upload a real jet photo and the flight appears live for visitors.</p>
+<form id="af">
+<div><label>From</label><input name="from" required></div>
+<div><label>To</label><input name="to" required></div>
+<div><label>Date</label><input name="date" type="date" required></div>
+<div><label>Aircraft</label><input name="jet" placeholder="Gulfstream G450" required></div>
+<div><label>Seats</label><input name="seats" type="number" min="1" max="19" required></div>
+<div><label>Regular price ($)</label><input name="was" type="number" min="0"></div>
+<div><label>Empty leg price ($)</label><input name="price" type="number" min="0" required></div>
+<div><label>Jet photo</label><input name="img" type="file" accept="image/*"></div>
+<button class="btn" type="submit">Publish flight</button>
+</form></div>
+</div></section>
+
+<section id="faq"><div class="wrap"><div class="eyebrow">FAQ</div><h2>Frequently asked questions</h2><div class="faq"><details><summary>How do empty leg flights work?</summary><p>An empty leg happens when a private jet has to fly without passengers, for example returning to its home base after dropping off a charter, or repositioning to pick up the next one. Rather than fly empty, the operator offers the seats at a reduced price. The route and departure time are set by the aircraft's schedule, so you book the flight as it is posted.</p></details><details><summary>Why are empty legs cheaper, and is there a catch?</summary><p>You are not paying for a round trip the aircraft has to make anyway, so the price is often much lower than a regular charter. The trade-off is flexibility. The route, airports and times are fixed, and because the aircraft's schedule can change, an operator may adjust or cancel an empty leg at short notice. If your plans are fixed or you must arrive at a precise time, a standard charter may suit you better.</p></details><details><summary>How is private jet pricing determined?</summary><p>Standard charter is priced per flight, not per seat. The main factors are the distance and flight time, the type and size of the aircraft, the dates you travel (holidays and peak days cost more), whether the aircraft has to reposition to pick you up, and airport, handling and fuel costs. Round trips and multi-stop trips are priced by the legs flown. Request a quote and we will compare options for your trip.</p></details><details><summary>What is included in the price?</summary><p>A quote normally covers the aircraft, flight crew, fuel and standard insurance. Items that are often charged separately include catering, ground transportation, landing and handling fees, international or customs fees, de-icing and taxes. Your quote will show what is and is not included, so there are no surprises.</p></details><details><summary>What is your cancellation policy?</summary><p>Cancellation terms depend on the operator and the aircraft, and are set out in the agreement you sign before paying. Many charters require a deposit and apply cancellation charges as departure approaches, and empty legs are often less flexible or non-refundable. We will explain the terms that apply to your flight before you commit.</p></details><details><summary>How far ahead should I book?</summary><p>Private flights can often be arranged on short notice, sometimes within hours, but you will have more choice and better pricing by booking a few days ahead. For holidays and major events, request a quote one to two weeks or more in advance. Empty legs are usually posted close to departure and can be booked quickly, so check often and be ready to decide.</p></details><details><summary>Who actually operates my flight?</summary><p>Drexler Aviation is a charter broker. We do not own or operate aircraft. Your flight is operated by a certificated air carrier that supplies the aircraft and crew and is responsible for the safe operation of the flight.</p></details><details><summary>When should I arrive at the airport, and what about bags and pets?</summary><p>Private flights skip the main terminal lines, and passengers usually arrive shortly before departure. Your itinerary will give the exact time and location. Baggage space depends on the aircraft, which is why each category above lists typical limits. Pets are often welcome, but tell us when you request your quote so we can confirm with the operator.</p></details></div><p class="demo">General information only. Specific terms, prices and availability are confirmed in your quote and charter agreement. Still have questions? <a href="#quote">Contact us</a>.</p></div></section>
+<section id="quote"><div class="wrap">
+<div class="eyebrow">Request a Quote</div><h2>Where would you like to go?</h2>
+<form class="quote" id="qf">
+<div><label for="qn">Name</label><input id="qn" required autocomplete="name"></div>
+<div><label for="qe">Email</label><input id="qe" type="email" required autocomplete="email"></div>
+<div><label for="qa">Departure</label><input id="qa" required></div>
+<div><label for="qb">Destination</label><input id="qb" required></div>
+<div><label for="qd">Date</label><input id="qd" type="date"></div>
+<div><label for="qr">Return date</label><input id="qr" type="date"></div>
+<div><label for="qp">Passengers</label><input id="qp" type="number" min="1" max="19"></div>
+<div class="full"><label for="qm">Notes</label><textarea id="qm" rows="3"></textarea></div>
+<div class="full"><button class="btn" type="submit">Request my quote</button></div>
+</form></div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="logo">Drexler <b>Aviation</b></div>
+<p>info@yourdomain.com &nbsp;|&nbsp; +1 (800) 555-0190</p>
+<p class="fine disc">Drexler Aviation is an air charter broker, not a direct air carrier or direct foreign air carrier, and does not own, maintain, or operate any aircraft. All air transportation services arranged by Drexler Aviation are provided by properly licensed third-party direct air carriers (such as FAA Part 135 certificated operators or equivalent foreign civil aviation authorities) that exercise full operational control over all flights, crew, and aircraft at all times.</p>
+<p class="fine">Empty leg availability, prices and schedules are subject to change or cancellation without notice due to operational requirements. Photos and illustrations are for reference and may not show the exact aircraft assigned.</p>
+<p class="fine">&copy; 2026 Drexler Aviation. All rights reserved.</p>
+</div></footer>
+<dialog id="dlg"><button class="x" id="dx" aria-label="Close">&times;</button><div id="dbox"></div></dialog>
+<datalist id="apl"></datalist>
+<div class="toast" id="ts"></div>
+
+<script src="js/logo.js"></script>
+<script src="js/app.js?v=4"></script>
+</body>
+</html>
